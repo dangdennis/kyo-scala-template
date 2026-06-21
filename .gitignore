@@ -1,0 +1,14 @@
+# Scala / scala-cli
+.bsp/
+.bloop/
+.metals/
+.scala-build/
+*.semanticdb
+
+# Build output
+*.jar
+
+# Misc
+.DS_Store
+.env
+.env.local

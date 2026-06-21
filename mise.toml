@@ -1,0 +1,3 @@
+[tools]
+java = "temurin-25"
+scala = "3.8.3"
